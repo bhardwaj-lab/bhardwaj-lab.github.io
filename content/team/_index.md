@@ -16,6 +16,13 @@ member:
     Mail: "j.he3@uu.nl"
     Weight: 1
 
+  - Name: "Alexander Vieth"
+    Image: ../assets/images/team/alex_vieth.jpg
+    Jobtitle: "Bioinformatics Engineer"
+    Linkedinurl: "alexander-vieth"
+    Mail: "a.vieth@uu.nl"
+    Weight: 1
+
   - Name: "Fernando Sancho Gomez"
     Image: ../assets/images/team/fernando_sgomez.jpg
     Jobtitle: "PhD Student"
