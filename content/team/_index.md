@@ -31,7 +31,7 @@ member:
     Weight: 1
 
   - Name: "Rahul Padala"
-    Image: ../assets/images/team/rahul_padala.png
+    Image: ../assets/images/team/rahul_padala.jpg
     Jobtitle: "PhD Student (shared w/ Bakkers group)"
     Linkedinurl: "#"
     Mail: "r.r.padala@uu.nl"
