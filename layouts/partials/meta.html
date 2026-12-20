@@ -1,16 +1,19 @@
-<title itemprop="name">{{if .IsHome}} {{ $.Site.Params.description }} | {{ .Title }}
-    {{else}} {{ .Title }} | {{ .Site.Title }} {{end}}
-</title>
-<meta name="description" content="{{ if .Description }}{{ .Description }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
+{{ $desc := .Description | default .Site.Params.description | default .Site.Params.moto }}
+{{ $ogimg := "" }}
+{{/* front matter paths are written as ../assets/...; strip that so the published URL is valid */}}
+{{ with resources.Get (.Params.featured_image | default .Site.Params.og_image | default .Site.Params.headimage | strings.TrimPrefix "../assets/") }}{{ $ogimg = .Permalink }}{{ end }}
+<title itemprop="name">{{ if .IsHome }}{{ .Site.Title }} | {{ $desc }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+<meta name="description" content="{{ $desc }}" />
 <meta property="og:title" content="{{ .Title }} | {{ .Site.Title }}" />
 <meta name="twitter:title" content="{{ .Title }} | {{ .Site.Title }}" />
 <meta itemprop="name" content="{{ .Title }} | {{ .Site.Title }}" />
 <meta name="application-name" content="{{ .Title }} | {{ .Site.Title }}" />
-<meta property="og:description"
-      content="{{ if .Description }}{{ .Description }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
+<meta property="og:description" content="{{ $desc }}" />
 <meta property="og:site_name" content="{{ .Site.Title }}" />
 <meta property="og:url" content="{{ .Permalink }}" />
 <meta property="og:locale" content="en">
-<meta property="og:image" content="{{ if .Params.featured_image }}{{ .Params.featured_image | relURL }}{{ else }}{{ .Site.Params.og_image | relURL }}{{ end }}" />
-<meta property="og:image:secure_url" content="{{ if .Params.featured_image }}{{ .Params.featured_image | absURL }}{{ else }}{{ .Site.Params.og_image | absURL }}{{ end }}" />
+{{ with $ogimg }}
+<meta property="og:image" content="{{ . }}" />
+<meta property="og:image:secure_url" content="{{ . }}" />
+{{ end }}
 <meta property="og:type" content="{{if .IsHome}}website{{else}}article{{end}}" />

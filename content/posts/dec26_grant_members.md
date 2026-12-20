@@ -3,7 +3,7 @@ title: "New members and a new grant"
 date: 2026-11-30
 draft: false
 language: en
-featured_image: ../assets/images/posts/collage.jpg
+featured_image: ../assets/images/posts/collage_dec26.jpg
 summary: We welcome three new members in our lab and a grant from open science NL
 author: vivek
 authorimage: ../assets/images/global/author.png

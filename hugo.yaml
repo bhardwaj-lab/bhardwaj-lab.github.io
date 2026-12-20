@@ -125,7 +125,7 @@ menu:
   main:
     - identifier: about
       name: About
-      url: "#"
+      url: /
       weight: 10
     - identifier: team
       name: Team
@@ -137,7 +137,7 @@ menu:
       weight: 30
     - identifier: news
       name: News
-      url: /categories/news
+      url: /posts/
       weight: 40
     - identifier: dropdown
       pre: complexdropdown
@@ -152,18 +152,19 @@ menu:
       post: "Open-source software from our lab"
       url: "https://github.com/bhardwaj-lab"
       weight: 10
-    - identifier: protocols
-      pre: stars # can be stars, comments or piechart
-      name: Protocols
-      post: "Check out our wet-lab protocols"
-      url: "#"
-      weight: 20
-    - identifier: datasets
-      pre: piechart # can be stars, comments or piechart
-      name: Datasets
-      post: "Access datasets from our lab"
-      url: "#"
-      weight: 30
+    # Re-enable once these pages exist (url was "#").
+    # - identifier: protocols
+    #   pre: stars # can be stars, comments or piechart
+    #   name: Protocols
+    #   post: "Check out our wet-lab protocols"
+    #   url: "#"
+    #   weight: 20
+    # - identifier: datasets
+    #   pre: piechart # can be stars, comments or piechart
+    #   name: Datasets
+    #   post: "Access datasets from our lab"
+    #   url: "#"
+    #   weight: 30
     - identifier: vacancy
       pre: comments # can be stars, comments or piechart
       name: Open positions
@@ -179,15 +180,11 @@ menu:
   footer:
     - identifier: about
       name: About
-      url: "#"
+      url: /
       weight: 10
-    - identifier: blog
-      name: Blog
-      url: /categories/blog/
-      weight: 20
     - identifier: news
       name: News
-      url: /categories/news/
+      url: /posts/
       weight: 30
     - identifier: contact
       name: Contact
