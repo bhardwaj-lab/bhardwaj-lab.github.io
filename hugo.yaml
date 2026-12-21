@@ -100,10 +100,9 @@ params:
     heading: "Stay Up to Date"
     content:
       - text: "Subscribe to our lab updates/open positions"
-    action: "https://formsubmit.co/3a6fe8a418a1fbfb7903d5859ca739da"
-    label: "Email address"
-    placeholder: "Enter your email"
-    button: "Notify me"
+    # Sender.net: account ID (from the loader script) and embedded form ID
+    sender_account: "68c01e13853564"
+    sender_form: "25ecb6ee5b663445JBb"
 
   social_media:
     github:
@@ -190,6 +189,10 @@ menu:
       name: Contact
       url: /contact/
       weight: 50
+    - identifier: privacy
+      name: Privacy
+      url: /privacy/
+      weight: 60
 
 markup:
   goldmark:
